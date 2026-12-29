@@ -6,9 +6,9 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0+</project_license>
   <name>System Stylesheet</name>
-  <summary>The look and feel for Oculus Desktop</summary>
+  <summary>The look and feel for Orbylis Desktop</summary>
   <description>
-    <p>An original Gtk.CSS stylesheet designed specifically for Oculus Desktop and its desktop environment: Pantheon.</p>
+    <p>An original Gtk.CSS stylesheet designed specifically for Orbylis Desktop and its desktop environment: Pantheon.</p>
     <p>Based on upstream work by elementary, Inc.</p>
   </description>
   <provides>
@@ -17,16 +17,16 @@
   <content_rating type="oars-1.1" />
   <translation type="gettext">io.elementary.stylesheet</translation>
   <compulsory_for_desktop>Pantheon</compulsory_for_desktop>
-  <developer id="com.oculusdesktop">
-    <name>Oculus Desktop Project</name>
+  <developer id="org.orbylis">
+    <name>Orbylis Desktop Project</name>
   </developer>
-  <url type="homepage">https://oculusdesktop.com/</url>
-  <url type="bugtracker">https://github.com/oculus-desktop/os-image/issues</url>
+  <url type="homepage">https://orbylis.org/</url>
+  <url type="bugtracker">https://github.com/orbylis/issues/issues</url>
 
   <releases>
     <release version="27.0" date="2026-12-05" urgency="medium">
       <description>
-        <p>Part of Oculus Desktop 27.0.</p>
+        <p>Part of Orbylis Desktop 27.0.</p>
       </description>
     </release>
     <release version="8.2.2" date="2025-12-02" urgency="medium">

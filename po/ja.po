@@ -25,13 +25,13 @@ msgstr "システムのスタイルシート"
 
 #: data/stylesheet.metainfo.xml.in:9
 #, fuzzy
-msgid "The look and feel for Oculus Desktop"
+msgid "The look and feel for Orbylis Desktop"
 msgstr "elementary OS の外観と操作性を定義"
 
 #: data/stylesheet.metainfo.xml.in:11
 #, fuzzy
 msgid ""
-"An original Gtk.CSS stylesheet designed specifically for Oculus Desktop and "
+"An original Gtk.CSS stylesheet designed specifically for Orbylis Desktop and "
 "its desktop environment: Pantheon."
 msgstr ""
 "elementary OS とそのデスクトップ環境 (Pantheon) 用にデザインされた、オリジナ"

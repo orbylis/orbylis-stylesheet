@@ -1,11 +1,11 @@
 
 %global debug_package %{nil}
-Name:           oculus-stylesheet
+Name:           orbylis-stylesheet
 Version:        27.0
 Release:        %autorelease -b 10
-Summary:        GTK stylesheet of Oculus Desktop
+Summary:        GTK stylesheet of Orbylis Desktop
 License:        GPL-3.0-or-later
-URL:            https://github.com/oculus-desktop/oculus-stylesheet
+URL:            https://github.com/orbylis/orbylis-stylesheet
 # This spec lives in the source repository; the archive is "git archive" of the released commit
 Source0:        %{name}-%{version}.tar.gz
 
@@ -20,11 +20,11 @@ BuildRequires:  sassc
 BuildRequires:  git
 
 %description
-The GTK 3 and GTK 4 theme of Oculus Desktop, in every accent color, with the
+The GTK 3 and GTK 4 theme of Orbylis Desktop, in every accent color, with the
 Tokyo and Stained Glass variants.
 
 It originated at elementary OS (https://github.com/elementary/stylesheet) and
-is now maintained by Oculus Desktop.
+is now maintained by Orbylis Desktop.
 
 %prep
 %autosetup

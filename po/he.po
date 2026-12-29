@@ -25,13 +25,13 @@ msgstr "גיליון העיצוב של המערכת"
 
 #: data/stylesheet.metainfo.xml.in:9
 #, fuzzy
-msgid "The look and feel for Oculus Desktop"
+msgid "The look and feel for Orbylis Desktop"
 msgstr "המראה והתחושה של elementary OS"
 
 #: data/stylesheet.metainfo.xml.in:11
 #, fuzzy
 msgid ""
-"An original Gtk.CSS stylesheet designed specifically for Oculus Desktop and "
+"An original Gtk.CSS stylesheet designed specifically for Orbylis Desktop and "
 "its desktop environment: Pantheon."
 msgstr ""
 "גיליון סגנון Gtk.CSS מקורי שעוצב במיוחד ל־elementary OS ולסביבת שולחן העבודה "

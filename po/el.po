@@ -26,12 +26,12 @@ msgstr "Φύλλο στυλ συστήματος"
 
 #: data/stylesheet.metainfo.xml.in:9
 #, fuzzy
-msgid "The look and feel for Oculus Desktop"
+msgid "The look and feel for Orbylis Desktop"
 msgstr "Η εμφάνιση και αίσθηση του elementary OS"
 
 #: data/stylesheet.metainfo.xml.in:11
 msgid ""
-"An original Gtk.CSS stylesheet designed specifically for Oculus Desktop and "
+"An original Gtk.CSS stylesheet designed specifically for Orbylis Desktop and "
 "its desktop environment: Pantheon."
 msgstr ""
 
