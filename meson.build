@@ -17,4 +17,12 @@ subdir('data')
 subdir('po')
 subdir('src')
 
+# The Sass sources, for orbylis-qt-theme to take its colors from (orbylis-stylesheet-devel)
+install_subdir('src/gtk-4.0',
+    install_dir: get_option('datadir') / 'orbylis-stylesheet' / 'scss',
+    strip_directory: true,
+    exclude_directories: ['assets'],
+    exclude_files: ['meson.build', 'glass.scss.in', 'tokyo.scss.in']
+)
+
 test('tokyo-contrast', find_program('tests/tokyo-contrast.py'), args: [meson.current_build_dir()])

@@ -26,6 +26,14 @@ Tokyo and Stained Glass variants.
 It originated at elementary OS (https://github.com/elementary/stylesheet) and
 is now maintained by Orbylis Desktop.
 
+%package devel
+Summary:        Sass sources of the Orbylis stylesheet
+Requires:       %{name} = %{version}-%{release}
+
+%description devel
+The stylesheet's Sass sources, for programs that draw with the desktop's colors
+and are built from them (orbylis-qt-theme).
+
 %prep
 %autosetup
 
@@ -75,6 +83,9 @@ is now maintained by Orbylis Desktop.
 %{_datadir}/themes/io.elementary.stylesheet.strawberry-glass/
 %{_datadir}/themes/io.elementary.stylesheet.strawberry-tokyo/
 %{_datadir}/themes/io.elementary.stylesheet.strawberry/
+
+%files devel
+%{_datadir}/orbylis-stylesheet/
 
 %changelog
 %autochangelog

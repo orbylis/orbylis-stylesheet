@@ -20,6 +20,22 @@ $tokyo-accents: (
     "slate": (#8a91b8, #5c638a),
 );
 
+// The elementary accent colors as the desktop's settings portal sends them. orbylis-qt-theme reads these from the
+// installed sources to find which accent above a program was told to use.
+$portal-accents: (
+    "strawberry": #ed5353,
+    "orange": #ffa154,
+    "banana": #f9c440,
+    "lime": #68b723,
+    "mint": #28bca3,
+    "blueberry": #3689e6,
+    "bubblegum": #de3e80,
+    "grape": #a56de2,
+    "cocoa": #8a715e,
+    "latte": #e7c591,
+    "slate": #667885,
+);
+
 $pair: map-get($tokyo-accents, $accent-name);
 $accent: nth($pair, 2);
 $on-accent: #ffffff;
